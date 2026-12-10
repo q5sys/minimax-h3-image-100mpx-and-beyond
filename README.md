@@ -1,1 +1,3 @@
 Natively Generate images up to 200 megapixels with Minimax H3 Image with this one simple trick...
+
+You may have problems opening the 800mpx sample, because its larger than a lot of image editors will want to open. Use something like GIMP, KRITA, Photoshop, etc.
